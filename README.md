@@ -9,6 +9,30 @@ Indian Institute of Technology Jammu
 
 **Tools Used:** DWSIM, Python, Google Colab, NumPy, Pandas and Matplotlib
 
+## Project Resources
+
+### Google Drive Project Files
+
+The complete project folder, including the Python notebook, DWSIM simulation files, screenshots, graphs and report, is available here:
+
+[**Open Complete Project Folder on Google Drive**](https://drive.google.com/drive/folders/1vlibUHUBEb4Mj_Bcpec4OVRwfXAPmhu_?usp=sharing)
+
+
+
+### Main Files
+- [Python Model Notebook](01_Python_Model/)
+- [DWSIM Simulation and Screenshots](02_DWSIM_Simulation/)
+- [Results and Graphs](03_Results_and_Graphs/)
+- [Final Project Report (PDF)](04_Project_Report/)
+
+### Key Project Features
+- Binary vapour-liquid equilibrium modelling.
+- Raoult's law and Peng–Robinson equation of state.
+- Flash calculations using the Rachford–Rice equation.
+- DWSIM process simulation.
+- Temperature and pressure sensitivity analysis.
+- Material balance verification.
+
 ## Project Overview
 
 This project studies the flash separation of a binary mixture of n-Hexane and n-Heptane.
