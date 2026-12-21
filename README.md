@@ -23,7 +23,7 @@ The complete project folder, including the Python notebook, DWSIM simulation fil
 - [Python Model Notebook](https://colab.research.google.com/drive/12q1nme6QxCTU7WsbZQfRip0zK9GXU4UR?usp=sharing)
 - [DWSIM Simulation and Screenshots](02_DWSIM_Simulation/)
 - [Results and Graphs](03_Results_and_Graphs/)
-- [Final Project Report (PDF)](04_Project_Report/)
+- [Final Project Report (PDF)](04_Project_Report/Binary_Flash_Separation_Report.pdf)
 
 ### Key Project Features
 - Binary vapour-liquid equilibrium modelling.
